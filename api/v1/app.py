@@ -2,11 +2,14 @@
 """
     flask application
 """
+import utils.http_session
+import utils.session
 from flask import Blueprint, Flask, jsonify, make_response
 from models import storage
 from os import getenv
 from api.v1.views import app_views
 
+import utils.transport
 app = Flask(__name__)
 app.register_blueprint(app_views)
 
